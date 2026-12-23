@@ -12,6 +12,16 @@ AUTO-LAB is the sister project of [HOLO-LAB](https://github.com/shridevikammar10
 
 ---
 
+## Demo
+
+[![AUTO-LAB demo: exploding an electric car, the battery pack, power flow and gears, the hybrid power split and the self-driving car's neural links](docs/demo.gif)](docs/demo_full.mp4)
+
+**[▶ Watch the full walkthrough (MP4, 6 min, with voice-over)](docs/demo_full.mp4)**: why we built AUTO-LAB, and how a student, a teacher, a technician and a researcher each use it.
+
+The recording is driven by mouse and keyboard; with a webcam, hand gestures do the same things (spread to explode, point and hold to fly in, push to x-ray).
+
+---
+
 ## Screenshots
 
 | | |
